@@ -1,0 +1,14 @@
+{
+  "name": "yongbi",
+  "version": "1.0.0",
+  "description": "idk.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "skimo",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.15.3"
+  }
+}
